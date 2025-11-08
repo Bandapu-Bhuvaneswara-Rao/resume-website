@@ -1,0 +1,92 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  background: #fff;
+  margin: 40px auto;
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+  text-align: center;
+  border-bottom: 3px solid #0078d7;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  color: #0078d7;
+}
+
+.contact {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* Sections */
+section {
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #0078d7;
+  border-bottom: 2px solid #0078d7;
+  padding-bottom: 6px;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+p, li {
+  font-size: 0.98rem;
+}
+
+ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding-top: 10px;
+  border-top: 2px solid #0078d7;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.15rem;
+  }
+
+  p, li {
+    font-size: 0.9rem;
+  }
+}
